@@ -1,6 +1,6 @@
 # RunPilot
 
-RunPilot is a local running coach for one runner. Ask for a sub-four-hour marathon plan to see your recent pace, a 16-week race overview, the next seven days of workouts, mapped routes and the local forecast for each session. Open an inline citation to inspect the supporting passage or expand **Tools used** to inspect the actual calls.
+RunPilot is a local running coach/marathong training partner for one runner. Ask for a sub-four-hour marathon plan to see your recent pace, a 16-week race overview, the next seven days of workouts, mapped routes and the local forecast for each session. Open an inline citation to inspect the supporting passage or expand **Tools used** to inspect the actual calls.
 
 ## Run locally
 
