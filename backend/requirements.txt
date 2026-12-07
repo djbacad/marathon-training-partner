@@ -1,0 +1,14 @@
+fastapi>=0.116,<1
+uvicorn[standard]>=0.34,<1
+httpx>=0.28,<1
+openai>=2.0,<3
+mcp>=1.24,<2
+chromadb==1.5.9
+chroma-hnswlib==0.7.5; sys_platform == "win32"
+SQLAlchemy>=2.0,<3
+python-dotenv>=1.0,<2
+python-multipart>=0.0.20,<1
+gpxpy>=1.6,<2
+pypdf>=5,<8
+icalendar>=6,<8
+tzdata>=2025.1

@@ -1,0 +1,14 @@
+{
+  "id": "stat2data-marathon",
+  "title": "Daily Training for a Marathon Runner",
+  "url": "https://vincentarelbundock.github.io/Rdatasets/doc/Stat2Data/Marathon.html",
+  "attribution": "Training records contributed by one of the Stat2 textbook authors. Distributed with the Stat2Data R package and exported to CSV in Vincent Arel-Bundock's Rdatasets collection.",
+  "package_url": "https://cran.r-project.org/package=Stat2Data",
+  "source_csv": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Stat2Data/Marathon.csv",
+  "source_sha256": "55642528fb91e0856a29285c25794d9e186f23d845d043c6734034a3f0e87685",
+  "license": "GNU General Public License, version 3",
+  "license_file": "GPL-3.0.txt",
+  "sample_start": "2005-05-02",
+  "sample_end": "2005-06-26",
+  "changes": "RunPilot selected every logged run in this eight-week Monday-to-Sunday interval, kept the source Date and TimeMin, converted Miles to kilometres using 1.609344 km/mile, and omitted the remaining columns. The dates in runs.json are the original dates. Madrid is the example planning location. The public training log has no GPS coordinates."
+}

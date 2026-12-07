@@ -1,0 +1,92 @@
+[
+  {
+    "id": "knopp-training-intensity",
+    "title": "Quantitative Analysis of 92 12-Week Sub-elite Marathon Training Plans",
+    "url": "https://doi.org/10.1186/s40798-024-00717-5",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© 2024 Melanie Knopp, Daniel Appelhans, Martin Schönfelder, Stephen Seiler and Henning Wackerhage. Sports Medicine – Open 10, article 50.",
+    "study_context": "The researchers coded the final 12 weeks of published plans using five intensity zones. Here zone 2 is the second-lowest zone in that model. These are descriptions of prescribed sessions.",
+    "sections": [
+      {
+        "section": "Key points · Training intensity in a five-zone model",
+        "text": "Most of the training volume was recommended to be run in zone 2."
+      }
+    ]
+  },
+  {
+    "id": "fokkema-long-run",
+    "title": "Training for a (half-)marathon: Training volume and longest endurance run related to performance and running injuries",
+    "url": "https://doi.org/10.1111/sms.13725",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© 2020 Tryntsje Fokkema, Ankie A. D. N. van Damme, Maarten W. J. Fornerod, Robert-Jan de Vos, Sita M. A. Bierma-Zeinstra and Marienke van Middelkoop. Scandinavian Journal of Medicine & Science in Sports 30, 1692–1704.",
+    "study_context": "This prospective observational study surveyed 441 marathon and 556 half-marathon runners. It compared reported training habits and race results. Each runner's current longest run and weekly volume provide context for interpreting the group findings.",
+    "sections": [
+      {
+        "section": "Discussion · Longest endurance run and finish time",
+        "text": "Also the length of the longest endurance run was associated with finish time, where longer endurance runs seem beneficial for finish time."
+      }
+    ]
+  },
+  {
+    "id": "dejong-lempke-training-frequency",
+    "title": "Training Volume and Training Frequency Changes Associated with Boston Marathon Race Performance",
+    "url": "https://doi.org/10.1007/s40279-025-02304-4",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© 2025 A. F. DeJong Lempke, K. E. Ackerman, T. Stellingwerff, L. M. Burke, A. L. Baggish, P. A. d’Hemecourt, S. Dyer, C. Troyanos, G. H. Saville, K. Adelzadeh, B. Holtzman, A. C. Hackney and K. E. Whitney. Sports Medicine 56, 243–256.",
+    "study_context": "The sample comprised 917 Boston Marathon runners who recalled their running and cross-training habits. Associations with race results reflect their overall preparation and experience.",
+    "sections": [
+      {
+        "section": "Conclusion · Weekly volume and quality sessions",
+        "text": "Higher overall running training volume and quality sessions in the 12–4 and 4–0 months before the Boston Marathon were associated with better performance."
+      }
+    ]
+  },
+  {
+    "id": "dong-li-race-pacing",
+    "title": "Pacing strategy patterns and performance outcomes in marathon running: A large-scale analysis of split time data",
+    "url": "https://doi.org/10.1371/journal.pone.0352808",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© 2026 Q. Dong and Z. Li. PLOS ONE 21, e0352808.",
+    "study_context": "The authors analysed timed splits from 78,912 Boston Marathon finishers. Positive splitting means running the second half more slowly than the first half.",
+    "sections": [
+      {
+        "section": "Discussion · Pacing practice and the long run",
+        "text": "Novice marathoners, who are most prone to strong positive-splitting, may particularly benefit from structured pacing practice during long training runs and tune-up races."
+      }
+    ]
+  },
+  {
+    "id": "smyth-lawlor-taper",
+    "title": "Longer Disciplined Tapers Improve Marathon Performance for Recreational Runners",
+    "url": "https://doi.org/10.3389/fspor.2021.735220",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© 2021 Barry Smyth and Aonghus Lawlor. Frontiers in Sports and Active Living 3, 735220.",
+    "study_context": "The researchers compared pre-race training records from recreational marathoners. They classified a taper as strict when weekly distance declined in successive weeks before the race.",
+    "sections": [
+      {
+        "section": "Abstract, Results · Duration of a pre-race taper",
+        "text": "longer tapers of up to 3 weeks were associated with better performance than shorter tapers"
+      }
+    ]
+  },
+  {
+    "id": "el-helou-race-weather",
+    "title": "Impact of Environmental Parameters on Marathon Running Performance",
+    "url": "https://doi.org/10.1371/journal.pone.0037407",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© 2012 Nour El Helou, Muriel Tafflet, Geoffroy Berthelot, Julien Tolaini, Andy Marc, Marion Guillaume, Christophe Hausswirth and Jean-François Toussaint. PLOS ONE 7, e37407.",
+    "study_context": "The authors matched finishing results from six city marathons to race-day weather. The temperature associated with maximum average speed varied with performance level. The observations concern prolonged racing.",
+    "sections": [
+      {
+        "section": "Abstract, Results · Air temperatures above the observed optimum",
+        "text": "When temperature increases above these optima, running speed decreases and withdrawal rates increase."
+      }
+    ]
+  }
+]
